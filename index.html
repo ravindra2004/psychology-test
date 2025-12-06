@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Psychology Trait & Career Test</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Psychology Trait Assessment</h1>
+    <p>Answer all questions honestly to get accurate results.</p>
+
+    <form id="testForm">
+      <div id="questions"></div>
+
+      <button type="submit" class="btn">Submit Test</button>
+    </form>
+
+    <!-- RESULTS SECTION -->
+    <div id="results" class="hidden">
+      <h2>Your Trait Results</h2>
+      <div id="traitOutput"></div>
+
+      <h2>Career & Business Suggestions</h2>
+      <div id="careerList"></div>
+
+      <h2>Trait Distribution</h2>
+      <canvas id="pieChart" width="300" height="300"></canvas>
+
+      <button id="restartBtn" class="btn">Restart Test</button>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
